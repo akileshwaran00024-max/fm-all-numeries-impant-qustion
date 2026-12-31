@@ -1,0 +1,6 @@
+{
+  "name": "Fluid Mechanics & Machinery Lab (CE25C12)",
+  "description": "Interactive 3D & 2D engineering lab, bilingual English/Tamil question bank, and live numerical solver for Fluid Mechanics and Machinery (CE25C12).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
